@@ -1,7 +1,7 @@
 {
-    "updated": "2026-12-05T01:52:23.126Z",
-    "total_downloads": 553188,
-    "total_stars": 368,
+    "updated": "2026-12-05T10:49:04.898Z",
+    "total_downloads": 553495,
+    "total_stars": 369,
     "themes": {
         "steam-custom-artworks": {
             "repo": "SpaceTheme/Steam-Custom-Artworks",
@@ -16,9 +16,9 @@
             "stars": 32,
             "forks": 4,
             "issues": 31,
-            "downloads": 1856,
+            "downloads": 1857,
             "sources": {
-                "releases": 1856,
+                "releases": 1857,
                 "clones": 0
             },
             "clonesCounted": {
@@ -59,14 +59,14 @@
             "updated": "2026-11-26T15:50:30Z",
             "description": "Theme with a dark aesthetic and modular-inspired look, offering clarity, flexibility, and an enhanced user experience.",
             "license": "MIT",
-            "stars": 298,
+            "stars": 299,
             "forks": 30,
             "issues": 15,
-            "downloads": 543468,
+            "downloads": 543772,
             "sources": {
-                "releases": 13173,
+                "releases": 13174,
                 "clones": 0,
-                "steambrew": 530295
+                "steambrew": 530598
             },
             "clonesCounted": {
                 "total": 0,
@@ -179,9 +179,9 @@
             "stars": 9,
             "forks": 2,
             "issues": 0,
-            "downloads": 5322,
+            "downloads": 5324,
             "sources": {
-                "releases": 5322,
+                "releases": 5324,
                 "clones": 0
             },
             "clonesCounted": {

@@ -92,13 +92,13 @@
             "date": "2026-10-11T05:54:49Z",
             "prerelease": false,
             "url": "https://github.com/SpaceTheme/Steam-Custom-Artworks/releases/tag/v20261011",
-            "downloads": 17,
+            "downloads": 18,
             "body": "<p>New artworks for the following games:<br>\nNo new AppIDs</p>",
             "assets": [
                 {
                     "name": "grid.zip",
                     "size": 382929187,
-                    "downloads": 17,
+                    "downloads": 18,
                     "url": "https://github.com/SpaceTheme/Steam-Custom-Artworks/releases/download/v20261011/grid.zip"
                 }
             ]
