@@ -7,13 +7,13 @@
             "date": "2024-11-24T19:35:01Z",
             "prerelease": false,
             "url": "https://github.com/SpaceTheme/Installer/releases/tag/v1.0.4",
-            "downloads": 4327,
+            "downloads": 4328,
             "body": "<h2>What's Changed</h2>\n<ul>\n<li>fix: changed name of folder by <a class=\"user-mention notranslate\" data-hovercard-type=\"user\" data-hovercard-url=\"/users/noxygalaxy/hovercard\" data-octo-click=\"hovercard-link-click\" data-octo-dimensions=\"link_type:self\" href=\"https://github.com/noxygalaxy\">@noxygalaxy</a> in <a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"2673213132\" data-permission-text=\"Title is private\" data-url=\"https://github.com/SpaceTheme/Installer/issues/17\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/SpaceTheme/Installer/pull/17/hovercard\" href=\"https://github.com/SpaceTheme/Installer/pull/17\">#17</a></li>\n<li>update: style order by <a class=\"user-mention notranslate\" data-hovercard-type=\"user\" data-hovercard-url=\"/users/SpaceEnergy/hovercard\" data-octo-click=\"hovercard-link-click\" data-octo-dimensions=\"link_type:self\" href=\"https://github.com/SpaceEnergy\">@SpaceEnergy</a> in <a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"2674016095\" data-permission-text=\"Title is private\" data-url=\"https://github.com/SpaceTheme/Installer/issues/20\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/SpaceTheme/Installer/pull/20/hovercard\" href=\"https://github.com/SpaceTheme/Installer/pull/20\">#20</a></li>\n<li>update: replace current theme with SpaceTheme by <a class=\"user-mention notranslate\" data-hovercard-type=\"user\" data-hovercard-url=\"/users/noxygalaxy/hovercard\" data-octo-click=\"hovercard-link-click\" data-octo-dimensions=\"link_type:self\" href=\"https://github.com/noxygalaxy\">@noxygalaxy</a> in <a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"2673283190\" data-permission-text=\"Title is private\" data-url=\"https://github.com/SpaceTheme/Installer/issues/19\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/SpaceTheme/Installer/pull/19/hovercard\" href=\"https://github.com/SpaceTheme/Installer/pull/19\">#19</a></li>\n<li>Copy Logs button by <a class=\"user-mention notranslate\" data-hovercard-type=\"user\" data-hovercard-url=\"/users/SpaceEnergy/hovercard\" data-octo-click=\"hovercard-link-click\" data-octo-dimensions=\"link_type:self\" href=\"https://github.com/SpaceEnergy\">@SpaceEnergy</a> in <a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"2674057216\" data-permission-text=\"Title is private\" data-url=\"https://github.com/SpaceTheme/Installer/issues/21\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/SpaceTheme/Installer/pull/21/hovercard\" href=\"https://github.com/SpaceTheme/Installer/pull/21\">#21</a></li>\n</ul>\n<p><strong>Full Changelog</strong>: <a class=\"commit-link\" href=\"https://github.com/SpaceTheme/Installer/compare/v1.0.3...v1.0.4\"><tt>v1.0.3...v1.0.4</tt></a></p>",
             "assets": [
                 {
                     "name": "SpaceTheme-Installer.exe",
                     "size": 76533957,
-                    "downloads": 4327,
+                    "downloads": 4328,
                     "url": "https://github.com/SpaceTheme/Installer/releases/download/v1.0.4/SpaceTheme-Installer.exe"
                 }
             ]
@@ -24,13 +24,13 @@
             "date": "2024-11-19T01:34:35Z",
             "prerelease": false,
             "url": "https://github.com/SpaceTheme/Installer/releases/tag/v1.0.3",
-            "downloads": 633,
+            "downloads": 634,
             "body": "<h2>What's Changed</h2>\n<ul>\n<li>add: install with client by <a class=\"user-mention notranslate\" data-hovercard-type=\"user\" data-hovercard-url=\"/users/SpaceEnergy/hovercard\" data-octo-click=\"hovercard-link-click\" data-octo-dimensions=\"link_type:self\" href=\"https://github.com/SpaceEnergy\">@SpaceEnergy</a> in <a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"2668261132\" data-permission-text=\"Title is private\" data-url=\"https://github.com/SpaceTheme/Installer/issues/12\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/SpaceTheme/Installer/pull/12/hovercard\" href=\"https://github.com/SpaceTheme/Installer/pull/12\">#12</a></li>\n<li>add: steam path auto-detect by <a class=\"user-mention notranslate\" data-hovercard-type=\"user\" data-hovercard-url=\"/users/noxygalaxy/hovercard\" data-octo-click=\"hovercard-link-click\" data-octo-dimensions=\"link_type:self\" href=\"https://github.com/noxygalaxy\">@noxygalaxy</a> in <a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"2670340933\" data-permission-text=\"Title is private\" data-url=\"https://github.com/SpaceTheme/Installer/issues/16\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/SpaceTheme/Installer/pull/16/hovercard\" href=\"https://github.com/SpaceTheme/Installer/pull/16\">#16</a></li>\n</ul>\n<p><strong>Full Changelog</strong>: <a class=\"commit-link\" href=\"https://github.com/SpaceTheme/Installer/compare/v1.0.2...v1.0.3\"><tt>v1.0.2...v1.0.3</tt></a></p>",
             "assets": [
                 {
                     "name": "SpaceTheme-Installer.exe",
                     "size": 76533007,
-                    "downloads": 633,
+                    "downloads": 634,
                     "url": "https://github.com/SpaceTheme/Installer/releases/download/v1.0.3/SpaceTheme-Installer.exe"
                 }
             ]
@@ -41,13 +41,13 @@
             "date": "2024-11-13T21:24:59Z",
             "prerelease": false,
             "url": "https://github.com/SpaceTheme/Installer/releases/tag/v1.0.2",
-            "downloads": 160,
+            "downloads": 161,
             "body": "<h2>What's Changed</h2>\n<ul>\n<li>fix: Steam path not found by <a class=\"user-mention notranslate\" data-hovercard-type=\"user\" data-hovercard-url=\"/users/noxygalaxy/hovercard\" data-octo-click=\"hovercard-link-click\" data-octo-dimensions=\"link_type:self\" href=\"https://github.com/noxygalaxy\">@noxygalaxy</a> &amp; <a class=\"user-mention notranslate\" data-hovercard-type=\"user\" data-hovercard-url=\"/users/SpaceEnergy/hovercard\" data-octo-click=\"hovercard-link-click\" data-octo-dimensions=\"link_type:self\" href=\"https://github.com/SpaceEnergy\">@SpaceEnergy</a> in <a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"2655710381\" data-permission-text=\"Title is private\" data-url=\"https://github.com/SpaceTheme/Installer/issues/11\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/SpaceTheme/Installer/pull/11/hovercard\" href=\"https://github.com/SpaceTheme/Installer/pull/11\">#11</a></li>\n</ul>\n<p><strong>Full Changelog</strong>: <a class=\"commit-link\" href=\"https://github.com/SpaceTheme/Installer/compare/v1.0.1...v1.0.2\"><tt>v1.0.1...v1.0.2</tt></a></p>",
             "assets": [
                 {
                     "name": "SpaceTheme-Installer.exe",
                     "size": 76523015,
-                    "downloads": 160,
+                    "downloads": 161,
                     "url": "https://github.com/SpaceTheme/Installer/releases/download/v1.0.2/SpaceTheme-Installer.exe"
                 }
             ]
@@ -58,13 +58,13 @@
             "date": "2024-11-11T19:47:13Z",
             "prerelease": false,
             "url": "https://github.com/SpaceTheme/Installer/releases/tag/v1.0.1",
-            "downloads": 115,
+            "downloads": 116,
             "body": "<h2>What's Changed</h2>\n<ul>\n<li>add: .gitignore</li>\n<li>add: version next to SpaceTheme text by <a class=\"user-mention notranslate\" data-hovercard-type=\"user\" data-hovercard-url=\"/users/noxygalaxy/hovercard\" data-octo-click=\"hovercard-link-click\" data-octo-dimensions=\"link_type:self\" href=\"https://github.com/noxygalaxy\">@noxygalaxy</a> in <a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"2649663372\" data-permission-text=\"Title is private\" data-url=\"https://github.com/SpaceTheme/Installer/issues/7\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/SpaceTheme/Installer/pull/7/hovercard\" href=\"https://github.com/SpaceTheme/Installer/pull/7\">#7</a></li>\n<li>fix: log height</li>\n</ul>\n<p><strong>Full Changelog</strong>: <a class=\"commit-link\" href=\"https://github.com/SpaceTheme/Installer/compare/v1.0.0...v1.0.1\"><tt>v1.0.0...v1.0.1</tt></a></p>",
             "assets": [
                 {
                     "name": "SpaceTheme-Installer.exe",
                     "size": 76522519,
-                    "downloads": 115,
+                    "downloads": 116,
                     "url": "https://github.com/SpaceTheme/Installer/releases/download/v1.0.1/SpaceTheme-Installer.exe"
                 }
             ]
@@ -75,13 +75,13 @@
             "date": "2024-11-11T14:28:45Z",
             "prerelease": false,
             "url": "https://github.com/SpaceTheme/Installer/releases/tag/v1.0.0",
-            "downloads": 91,
+            "downloads": 92,
             "body": "<h2>What's Changed</h2>\n<ul>\n<li>Add discord.ps1 installer by <a class=\"user-mention notranslate\" data-hovercard-type=\"user\" data-hovercard-url=\"/users/noxygalaxy/hovercard\" data-octo-click=\"hovercard-link-click\" data-octo-dimensions=\"link_type:self\" href=\"https://github.com/noxygalaxy\">@noxygalaxy</a> in <a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"2612212548\" data-permission-text=\"Title is private\" data-url=\"https://github.com/SpaceTheme/Installer/issues/1\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/SpaceTheme/Installer/pull/1/hovercard\" href=\"https://github.com/SpaceTheme/Installer/pull/1\">#1</a></li>\n<li>Add steam.ps1 installer by <a class=\"user-mention notranslate\" data-hovercard-type=\"user\" data-hovercard-url=\"/users/noxygalaxy/hovercard\" data-octo-click=\"hovercard-link-click\" data-octo-dimensions=\"link_type:self\" href=\"https://github.com/noxygalaxy\">@noxygalaxy</a> in <a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"2613571328\" data-permission-text=\"Title is private\" data-url=\"https://github.com/SpaceTheme/Installer/issues/3\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/SpaceTheme/Installer/pull/3/hovercard\" href=\"https://github.com/SpaceTheme/Installer/pull/3\">#3</a></li>\n<li>v1.0.0 GUI Installer by <a class=\"user-mention notranslate\" data-hovercard-type=\"user\" data-hovercard-url=\"/users/noxygalaxy/hovercard\" data-octo-click=\"hovercard-link-click\" data-octo-dimensions=\"link_type:self\" href=\"https://github.com/noxygalaxy\">@noxygalaxy</a> in <a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"2649324470\" data-permission-text=\"Title is private\" data-url=\"https://github.com/SpaceTheme/Installer/issues/6\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/SpaceTheme/Installer/pull/6/hovercard\" href=\"https://github.com/SpaceTheme/Installer/pull/6\">#6</a></li>\n</ul>\n<h2>New Contributors</h2>\n<ul>\n<li><a class=\"user-mention notranslate\" data-hovercard-type=\"user\" data-hovercard-url=\"/users/noxygalaxy/hovercard\" data-octo-click=\"hovercard-link-click\" data-octo-dimensions=\"link_type:self\" href=\"https://github.com/noxygalaxy\">@noxygalaxy</a> made their first contribution in <a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"2612212548\" data-permission-text=\"Title is private\" data-url=\"https://github.com/SpaceTheme/Installer/issues/1\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/SpaceTheme/Installer/pull/1/hovercard\" href=\"https://github.com/SpaceTheme/Installer/pull/1\">#1</a></li>\n</ul>\n<p><strong>Full Changelog</strong>: <a href=\"https://github.com/SpaceTheme/Installer/commits/v1.0.0\">https://github.com/SpaceTheme/Installer/commits/v1.0.0</a></p>",
             "assets": [
                 {
                     "name": "SpaceTheme.Installer.exe",
                     "size": 76535124,
-                    "downloads": 91,
+                    "downloads": 92,
                     "url": "https://github.com/SpaceTheme/Installer/releases/download/v1.0.0/SpaceTheme.Installer.exe"
                 }
             ]
