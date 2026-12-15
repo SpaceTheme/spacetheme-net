@@ -1,7 +1,7 @@
 {
-    "updated": "2026-12-14T15:44:38.749Z",
-    "total_downloads": 562754,
-    "total_stars": 368,
+    "updated": "2026-12-15T12:44:26.785Z",
+    "total_downloads": 563329,
+    "total_stars": 369,
     "themes": {
         "steam-custom-artworks": {
             "repo": "SpaceTheme/Steam-Custom-Artworks",
@@ -14,11 +14,11 @@
             "description": "Custom covers, banners, heroes and logos for your Steam library in one consistent style.",
             "license": "MIT",
             "stars": 32,
-            "forks": 3,
+            "forks": 2,
             "issues": 31,
-            "downloads": 1885,
+            "downloads": 1887,
             "sources": {
-                "releases": 1885,
+                "releases": 1887,
                 "clones": 0
             },
             "clonesCounted": {
@@ -59,14 +59,14 @@
             "updated": "2026-11-26T15:50:30Z",
             "description": "Theme with a dark aesthetic and modular-inspired look, offering clarity, flexibility, and an enhanced user experience.",
             "license": "MIT",
-            "stars": 298,
+            "stars": 299,
             "forks": 30,
             "issues": 19,
-            "downloads": 552958,
+            "downloads": 553528,
             "sources": {
                 "releases": 13181,
                 "clones": 0,
-                "steambrew": 539777
+                "steambrew": 540347
             },
             "clonesCounted": {
                 "total": 0,
@@ -179,9 +179,9 @@
             "stars": 9,
             "forks": 2,
             "issues": 0,
-            "downloads": 5348,
+            "downloads": 5351,
             "sources": {
-                "releases": 5348,
+                "releases": 5351,
                 "clones": 0
             },
             "clonesCounted": {
