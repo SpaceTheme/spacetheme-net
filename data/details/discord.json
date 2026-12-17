@@ -92,13 +92,13 @@
             "date": "2023-12-10T23:27:13Z",
             "prerelease": false,
             "url": "https://github.com/SpaceTheme/Discord/releases/tag/v1.3.0-alpha-part_1/2",
-            "downloads": 91,
+            "downloads": 92,
             "body": "<ul>\n<li>Codeblock part 2/2</li>\n<li>Emoji/Sticker/Gif picker</li>\n<li>Server members tab v0.1</li>\n<li>Source code improvement</li>\n<li>Bug fixes\n<ul>\n<li>Role and Permissions width</li>\n<li>Chat compact mode</li>\n</ul>\n</li>\n</ul>\n<p><strong><a href=\"https://github.com/SpaceEnergy/SpaceEnergy.github.io/commit/ab558ea2268c4b5cd305df201ec7e41aa27bcd6a\">Full Changelog</a></strong></p>",
             "assets": [
                 {
                     "name": "SpaceTheme-alpha.theme.css",
                     "size": 802,
-                    "downloads": 91,
+                    "downloads": 92,
                     "url": "https://github.com/SpaceTheme/Discord/releases/download/v1.3.0-alpha-part_1/2/SpaceTheme-alpha.theme.css"
                 }
             ]
