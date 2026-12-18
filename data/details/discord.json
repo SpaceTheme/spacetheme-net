@@ -126,13 +126,13 @@
             "date": "2023-11-12T16:10:53Z",
             "prerelease": false,
             "url": "https://github.com/SpaceTheme/Discord/releases/tag/v1.2.8-alpha",
-            "downloads": 34,
+            "downloads": 35,
             "body": "<ul>\n<li>Voice calls v0.1</li>\n<li>New server dropdown</li>\n<li>Compact chat member list for vertical monitors</li>\n<li>Vencord addon list</li>\n<li>Remove Fluent status icons</li>\n<li>Source code improvements</li>\n<li>Bug fixes\n<ul>\n<li>Folder icon</li>\n<li>Message bubbles</li>\n<li>Custom gradient username</li>\n<li>Adding margin to text in no permission message input</li>\n<li>Removing attach button in no permission message input</li>\n</ul>\n</li>\n</ul>\n<p><strong><a href=\"https://github.com/SpaceEnergy/SpaceEnergy.github.io/commit/0344e03374afd2ee355b656b9c60c257af07fc32\">Full Changelog</a></strong></p>",
             "assets": [
                 {
                     "name": "SpaceTheme-alpha.theme.css",
                     "size": 802,
-                    "downloads": 34,
+                    "downloads": 35,
                     "url": "https://github.com/SpaceTheme/Discord/releases/download/v1.2.8-alpha/SpaceTheme-alpha.theme.css"
                 }
             ]
