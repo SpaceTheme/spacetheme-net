@@ -783,13 +783,13 @@
             "date": "2025-08-19T14:07:38Z",
             "prerelease": false,
             "url": "https://github.com/SpaceTheme/Steam/releases/tag/v20250819",
-            "downloads": 64,
+            "downloads": 65,
             "body": "<h2>v2025-08-19 is now out!</h2>\n<h3>Theme settings</h3>\n<ul>\n<li><a href=\"https://github.com/SpaceTheme/Steam/commit/6e250af\"><code>6e250af</code></a> - Added \"Window Controls\" - <em>Hide the Window Controls (Minimize, Maximize, Close) from the titlebar</em></li>\n<li><a href=\"https://github.com/SpaceTheme/Steam/commit/71d1d3c\"><code>71d1d3c</code></a> - Added \"Info sidebar on right\" - <em>Changes the info sidebar from right to left</em></li>\n<li><a href=\"https://github.com/SpaceTheme/Steam/commit/bd7d519\"><code>bd7d519</code></a> - Update \"Gamepage\"</li>\n</ul>\n<h3>Update</h3>\n<ul>\n<li><a href=\"https://github.com/SpaceTheme/Steam/commit/268349b\"><code>268349b</code></a> -  Agecheck</li>\n<li><a href=\"https://github.com/SpaceTheme/Steam/commit/6624ae0\"><code>6624ae0</code></a> -  Store Navbar Max Width</li>\n</ul>\n<h3>Bug fixes</h3>\n<ul>\n<li><a href=\"https://github.com/SpaceTheme/Steam/commit/92cb64b\"><code>92cb64b</code></a> - Typing Message... indicator is out of chat window (<a href=\"https://github.com/SpaceTheme/Steam/issues/92\" data-hovercard-type=\"issue\" data-hovercard-url=\"/SpaceTheme/Steam/issues/92/hovercard\">#92</a>)</li>\n</ul>\n<h3>Know issue</h3>\n<ul>\n<li>If the \"Userpannel &amp; Downloadpannel\" option is active and you open the download page and back again, the userpannel &amp; downloadpannel is gone and is only available again after a Steam restart</li>\n</ul>\n<p><strong>Full Changelog</strong>: <a href=\"https://github.com/SpaceTheme/Steam/compare/v20250812...v20250819\"><code>v20250812...v20250819</code></a></p>",
             "assets": [
                 {
                     "name": "SpaceTheme_for_Steam.zip",
                     "size": 100462,
-                    "downloads": 64,
+                    "downloads": 65,
                     "url": "https://github.com/SpaceTheme/Steam/releases/download/v20250819/SpaceTheme_for_Steam.zip"
                 }
             ]
@@ -834,13 +834,13 @@
             "date": "2025-07-24T22:33:08Z",
             "prerelease": false,
             "url": "https://github.com/SpaceTheme/Steam/releases/tag/v20250725",
-            "downloads": 138,
+            "downloads": 139,
             "body": "<h2>v2025-07-25 is now out!</h2>\n<h3>Skin</h3>\n<ul>\n<li><a href=\"https://github.com/SpaceTheme/Steam/commit/c7d5286\"><code>c7d5286</code></a> - Millennium Sidebar</li>\n<li><a href=\"https://github.com/SpaceTheme/Steam/commit/01e7cf1\"><code>01e7cf1</code></a> - Augmented Steam Store Button (<a href=\"https://github.com/SpaceTheme/Steam/issue/90\">#90</a>)</li>\n</ul>\n<h3>Bug fixes</h3>\n<ul>\n<li><a href=\"https://github.com/SpaceTheme/Steam/commit/0b47632\"><code>0b47632</code></a> - Default Of \"Achievement Notification\" Option</li>\n<li><a href=\"https://github.com/SpaceTheme/Steam/commit/656796b\"><code>656796b</code></a> - Border-Top In The Millennium Settings</li>\n</ul>\n<h3>Know issue</h3>\n<ul>\n<li>If the \"Userpannel &amp; Downloadpannel\" option is active and you open the download page and back again, the userpannel &amp; downloadpannel is gone and is only available again after a Steam restart</li>\n</ul>\n<p><strong>Full Changelog</strong>: <a href=\"https://github.com/SpaceTheme/Steam/compare/v20250718...v20250725\"><code>v20250718...v20250725</code></a></p>",
             "assets": [
                 {
                     "name": "SpaceTheme_for_Steam.zip",
                     "size": 89019,
-                    "downloads": 138,
+                    "downloads": 139,
                     "url": "https://github.com/SpaceTheme/Steam/releases/download/v20250725/SpaceTheme_for_Steam.zip"
                 }
             ]
@@ -919,13 +919,13 @@
             "date": "2025-06-01T13:03:56Z",
             "prerelease": false,
             "url": "https://github.com/SpaceTheme/Steam/releases/tag/v20250601",
-            "downloads": 110,
+            "downloads": 111,
             "body": "<h2>v2025-06-01 is now out!</h2>\n<h3>Theme settings</h3>\n<ul>\n<li><a href=\"https://github.com/SpaceTheme/Steam/commit/a3b6374\"><code>a3b6374</code></a> - Added - \"Arial\" Custom Font</li>\n<li><a href=\"https://github.com/SpaceTheme/Steam/commit/387e774\"><code>387e774</code></a> - Added - Store Sidebar Only On Hover</li>\n</ul>\n<h3>Know issue</h3>\n<ul>\n<li>If the \"Userpannel &amp; Downloadpannel\" option is active and you open the download page and back again, the userpannel &amp; downloadpannel is gone and is only available again after a Steam restart</li>\n</ul>\n<p><strong>Full Changelog</strong>: <a href=\"https://github.com/SpaceTheme/Steam/compare/v20250525...v20250601\"><code>v20250525...v20250601</code></a></p>",
             "assets": [
                 {
                     "name": "SpaceTheme_for_Steam.zip",
                     "size": 69632,
-                    "downloads": 110,
+                    "downloads": 111,
                     "url": "https://github.com/SpaceTheme/Steam/releases/download/v20250601/SpaceTheme_for_Steam.zip"
                 }
             ]
@@ -936,13 +936,13 @@
             "date": "2025-05-25T02:30:54Z",
             "prerelease": false,
             "url": "https://github.com/SpaceTheme/Steam/releases/tag/v20250525",
-            "downloads": 198,
+            "downloads": 199,
             "body": "<h2>v2025-05-25 is now out!</h2>\n<h3>Theme settings</h3>\n<ul>\n<li><a href=\"https://github.com/SpaceTheme/Steam/commit/f25bf74\"><code>f25bf74</code></a> - Custom Font</li>\n</ul>\n<h3>Know issue</h3>\n<ul>\n<li>If the \"Userpannel &amp; Downloadpannel\" option is active and you open the download page and back again, the userpannel &amp; downloadpannel is gone and is only available again after a Steam restart</li>\n</ul>\n<p><strong>Full Changelog</strong>: <a href=\"https://github.com/SpaceTheme/Steam/compare/v20250524...v20250525\"><code>v20250524...v20250525</code></a></p>",
             "assets": [
                 {
                     "name": "SpaceTheme_for_Steam.zip",
                     "size": 68599,
-                    "downloads": 198,
+                    "downloads": 199,
                     "url": "https://github.com/SpaceTheme/Steam/releases/download/v20250525/SpaceTheme_for_Steam.zip"
                 }
             ]
@@ -953,13 +953,13 @@
             "date": "2025-05-23T23:51:02Z",
             "prerelease": false,
             "url": "https://github.com/SpaceTheme/Steam/releases/tag/v202505024",
-            "downloads": 40,
+            "downloads": 41,
             "body": "<h2>v2025-05-24 is now out!</h2>\n<h3>Skin</h3>\n<ul>\n<li><a href=\"https://github.com/SpaceTheme/Steam/commit/9e48746\"><code>9e48746</code></a> - Gamepage, Settings/Info/Favorites Button</li>\n<li><a href=\"https://github.com/SpaceTheme/Steam/commit/2644722\"><code>2644722</code></a> - Gamepage, VR Required Tag</li>\n</ul>\n<h3>Improve</h3>\n<ul>\n<li><a href=\"https://github.com/SpaceTheme/Steam/commit/86d4595\"><code>86d4595</code></a> - Bigger Banner Theme Setting</li>\n<li><a href=\"https://github.com/SpaceTheme/Steam/commit/67a899b\"><code>67a899b</code></a> - Custom Icons</li>\n</ul>\n<h3>Know issue</h3>\n<ul>\n<li>If the \"Userpannel &amp; Downloadpannel\" option is active and you open the download page and back again, the userpannel &amp; downloadpannel is gone and is only available again after a Steam restart</li>\n</ul>\n<p><strong>Full Changelog</strong>: <a href=\"https://github.com/SpaceTheme/Steam/compare/v20250522...v20250524\"><code>v20250522...v20250524</code></a></p>",
             "assets": [
                 {
                     "name": "SpaceTheme_for_Steam.zip",
                     "size": 65583,
-                    "downloads": 40,
+                    "downloads": 41,
                     "url": "https://github.com/SpaceTheme/Steam/releases/download/v202505024/SpaceTheme_for_Steam.zip"
                 }
             ]
@@ -970,13 +970,13 @@
             "date": "2025-05-22T00:56:35Z",
             "prerelease": false,
             "url": "https://github.com/SpaceTheme/Steam/releases/tag/v202505022",
-            "downloads": 52,
+            "downloads": 53,
             "body": "<h2>v2025-05-22 is now out!</h2>\n<h3>Added</h3>\n<ul>\n<li><a href=\"https://github.com/SpaceTheme/Steam/commit/f4f99dc\"><code>f4f99dc</code></a> - More Custom Icons</li>\n<li><a href=\"https://github.com/SpaceTheme/Steam/commit/16da11b\"><code>16da11b</code></a> - Download Page Support For Steam-Custom-Artworks</li>\n</ul>\n<h3>Bug fixes</h3>\n<ul>\n<li><a href=\"https://github.com/SpaceTheme/Steam/commit/76d0609\"><code>76d0609</code></a> - White Square In Downlaod Page Using Custom Steam Artworks (<a href=\"https://github.com/SpaceTheme/Steam/issue/79\">#79</a>)</li>\n<li><a href=\"https://github.com/SpaceTheme/Steam/commit/e5b959a\"><code>e5b959a</code></a> - Demo Gamepage Overlapping Button (<a href=\"https://github.com/SpaceTheme/Steam/issue/78\">#78</a>)</li>\n</ul>\n<h3>Know issue</h3>\n<ul>\n<li>If the \"Userpannel &amp; Downloadpannel\" option is active and you open the download page and back again, the userpannel &amp; downloadpannel is gone and is only available again after a Steam restart</li>\n</ul>\n<p><strong>Full Changelog</strong>: <a href=\"https://github.com/SpaceTheme/Steam/compare/v20250520...v20250522\"><code>v20250520...v20250522</code></a></p>",
             "assets": [
                 {
                     "name": "SpaceTheme_for_Steam.zip",
                     "size": 64820,
-                    "downloads": 52,
+                    "downloads": 53,
                     "url": "https://github.com/SpaceTheme/Steam/releases/download/v202505022/SpaceTheme_for_Steam.zip"
                 }
             ]
@@ -1038,13 +1038,13 @@
             "date": "2025-05-04T17:54:35Z",
             "prerelease": false,
             "url": "https://github.com/SpaceTheme/Steam/releases/tag/v20250504",
-            "downloads": 54,
+            "downloads": 55,
             "body": "<h2>v2025-05-04 is now out!</h2>\n<h3>Skin</h3>\n<ul>\n<li><a href=\"https://github.com/SpaceTheme/Steam/commit/2ef1b92\"><code>2ef1b92</code></a> - Store, News Page</li>\n</ul>\n<h3>Added</h3>\n<ul>\n<li><a href=\"https://github.com/SpaceTheme/Steam/commit/feb1328\"><code>feb1328</code></a> - Divider In Sidebar</li>\n</ul>\n<h3>Improve</h3>\n<ul>\n<li><a href=\"https://github.com/SpaceTheme/Steam/commit/86d2056\"><code>86d2056</code></a> - Move \"NEW TO LIBRARY\" Text In Libhome To Bottom And Install Button To Top</li>\n</ul>\n<h3>Bug fixes</h3>\n<ul>\n<li><a href=\"https://github.com/SpaceTheme/Steam/commit/e54e9b6\"><code>e54e9b6</code></a> - Icon for the \"rename collection\" button is oversized and misaligned (<a href=\"https://github.com/SpaceTheme/Steam/pull/71\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/SpaceTheme/Steam/pull/71/hovercard\">#71</a>)</li>\n</ul>\n<h3>Know issue</h3>\n<ul>\n<li>If the \"Userpannel &amp; Downloadpannel\" option is active and you open the download page and back again, the userpannel &amp; downloadpannel is gone and is only available again after a Steam restart</li>\n</ul>\n<p><strong>Full Changelog</strong>: <a href=\"https://github.com/SpaceTheme/Steam/compare/v20250428...v20250504\"><code>v20250428...v20250504</code></a></p>",
             "assets": [
                 {
                     "name": "SpaceTheme_for_Steam.zip",
                     "size": 63831,
-                    "downloads": 54,
+                    "downloads": 55,
                     "url": "https://github.com/SpaceTheme/Steam/releases/download/v20250504/SpaceTheme_for_Steam.zip"
                 }
             ]
@@ -1089,13 +1089,13 @@
             "date": "2025-04-03T01:41:05Z",
             "prerelease": false,
             "url": "https://github.com/SpaceTheme/Steam/releases/tag/v20250403",
-            "downloads": 433,
+            "downloads": 434,
             "body": "<h2>v2025-04-03 is now out!</h2>\n<h3>Skin</h3>\n<ul>\n<li>Library Scroll To Top</li>\n</ul>\n<h3>Added</h3>\n<ul>\n<li>More Custom Icons ( Playbar On The Library Gamepage)</li>\n</ul>\n<h3>Bug fixes</h3>\n<ul>\n<li>Gamepage Post-Game Summary</li>\n<li>Library Play Next Pannel</li>\n</ul>\n<h3>Know issue</h3>\n<ul>\n<li>If the \"Userpannel &amp; Downloadpannel\" option is active and you open the download page and back again, the userpannel &amp; downloadpannel is gone and is only available again after a Steam restart</li>\n</ul>\n<p><strong>Full Changelog</strong>: <a href=\"https://github.com/SpaceTheme/Steam/compare/v20250330_hotfix...v20250403\"><code>v20250330_hotfix...v20250403</code></a></p>",
             "assets": [
                 {
                     "name": "SpaceTheme_for_Steam.zip",
                     "size": 60482,
-                    "downloads": 433,
+                    "downloads": 434,
                     "url": "https://github.com/SpaceTheme/Steam/releases/download/v20250403/SpaceTheme_for_Steam.zip"
                 }
             ]
@@ -1106,13 +1106,13 @@
             "date": "2025-03-30T02:26:15Z",
             "prerelease": false,
             "url": "https://github.com/SpaceTheme/Steam/releases/tag/v20250330",
-            "downloads": 27,
+            "downloads": 28,
             "body": "<h2>v2025-03-30 is now out!</h2>\n<h3>Skin</h3>\n<ul>\n<li>Webkit Footer</li>\n</ul>\n<h3>Added</h3>\n<ul>\n<li>Regular Icon Font</li>\n<li>Store Search Suggests Tags &amp; Creator Card Hover Effect</li>\n</ul>\n<h3>Improve</h3>\n<ul>\n<li>Gamepage Post-Game Summary</li>\n<li>Store Gamepage Header - <em>(Only When \"Store Gamepage\" Option Is Enabled)</em></li>\n</ul>\n<h3>Change</h3>\n<ul>\n<li>Store Navbar Searchbar Max-Width To 430px</li>\n<li>Store Navbar Wishlist/Cart Buttons</li>\n</ul>\n<h3>Bug fixes</h3>\n<ul>\n<li>Userpannel Option</li>\n</ul>\n<h3>Know issue</h3>\n<ul>\n<li>If the \"Userpannel &amp; Downloadpannel\" option is active and you open the download page and back again, the userpannel &amp; downloadpannel is gone and is only available again after a Steam restart</li>\n</ul>\n<p><strong>Full Changelog</strong>: <a href=\"https://github.com/SpaceTheme/Steam/compare/v20250327...v20250330\"><code>v20250327..v20250330</code></a></p>",
             "assets": [
                 {
                     "name": "SpaceTheme_for_Steam.zip",
                     "size": 59319,
-                    "downloads": 27,
+                    "downloads": 28,
                     "url": "https://github.com/SpaceTheme/Steam/releases/download/v20250330/SpaceTheme_for_Steam.zip"
                 }
             ]
@@ -1191,13 +1191,13 @@
             "date": "2025-03-15T17:44:11Z",
             "prerelease": false,
             "url": "https://github.com/SpaceTheme/Steam/releases/tag/v20250315",
-            "downloads": 52,
+            "downloads": 53,
             "body": "<h2>v2025-03-15 is now out!</h2>\n<h3>Theme settings</h3>\n<ul>\n<li>Change \"Navigation buttons\" Default To \"no\"</li>\n<li>Change \"Shop Cart Recommendations\" Default To \"no\"</li>\n</ul>\n<h3>Skin</h3>\n<ul>\n<li>Store Gamepage Header - <em>gamepage looks buggy but it is not (it is currently in the skinning process)</em></li>\n</ul>\n<h3>Added</h3>\n<ul>\n<li>Info To readme.md</li>\n</ul>\n<h3>Change/Update</h3>\n<ul>\n<li>Store Navbar Width</li>\n</ul>\n<h3>Bug fixes</h3>\n<ul>\n<li>Legacy Popup Titlebar / Can not close or drag image popup from friends chat (<a href=\"https://github.com/SpaceTheme/Steam/issues/44\" data-hovercard-type=\"issue\" data-hovercard-url=\"/SpaceTheme/Steam/issues/44/hovercard\">#44</a>)</li>\n<li>Can't give award cause Give an award tab (UI in general) is too big and you can't scroll (<a href=\"https://github.com/SpaceTheme/Steam/issues/41\" data-hovercard-type=\"issue\" data-hovercard-url=\"/SpaceTheme/Steam/issues/41/hovercard\">#41</a>)</li>\n</ul>\n<h3>Know issue</h3>\n<ul>\n<li>If the \"Userpannel &amp; Downloadpannel\" option is active and you open the download page and back again, the userpannel &amp; downloadpannel is gone and is only available again after a Steam restart</li>\n</ul>\n<p><strong>Full Changelog</strong>: <a href=\"https://github.com/SpaceTheme/Steam/compare/v20250311...v20250315\"><code>v20250311..v20250315</code></a></p>",
             "assets": [
                 {
                     "name": "SpaceTheme_for_Steam.zip",
                     "size": 57423,
-                    "downloads": 52,
+                    "downloads": 53,
                     "url": "https://github.com/SpaceTheme/Steam/releases/download/v20250315/SpaceTheme_for_Steam.zip"
                 }
             ]
