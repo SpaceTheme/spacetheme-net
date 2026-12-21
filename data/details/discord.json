@@ -245,13 +245,13 @@
             "date": "2023-07-30T15:53:20Z",
             "prerelease": false,
             "url": "https://github.com/SpaceTheme/Discord/releases/tag/v1.2.2-alpha",
-            "downloads": 30,
+            "downloads": 31,
             "body": "<ul>\n<li>Setting width 100%</li>\n<li>Connections tab (User settings)</li>\n<li>Source code improvements</li>\n<li>Bug fixes</li>\n</ul>",
             "assets": [
                 {
                     "name": "SpaceTheme-alpha.theme.css",
                     "size": 615,
-                    "downloads": 30,
+                    "downloads": 31,
                     "url": "https://github.com/SpaceTheme/Discord/releases/download/v1.2.2-alpha/SpaceTheme-alpha.theme.css"
                 }
             ]
