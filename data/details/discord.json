@@ -160,13 +160,13 @@
             "date": "2023-10-13T20:00:16Z",
             "prerelease": false,
             "url": "https://github.com/SpaceTheme/Discord/releases/tag/v1.2.6-alpha",
-            "downloads": 34,
+            "downloads": 35,
             "body": "<ul>\n<li>Login screen</li>\n<li>New BetterDiscord addon list</li>\n<li>Spotify invite rework</li>\n<li>Better Spotify profile activity</li>\n<li>Better edited message date</li>\n<li>Radio buttons</li>\n<li>Context menu</li>\n<li>Source code improvements</li>\n<li>Bug fixes</li>\n</ul>\n<p><strong><a href=\"https://github.com/SpaceEnergy/SpaceEnergy.github.io/commit/683b17a8f72cac570f5ada608c04f12e5705b609\">Full Changelog</a></strong></p>",
             "assets": [
                 {
                     "name": "SpaceTheme-alpha.theme.css",
                     "size": 802,
-                    "downloads": 34,
+                    "downloads": 35,
                     "url": "https://github.com/SpaceTheme/Discord/releases/download/v1.2.6-alpha/SpaceTheme-alpha.theme.css"
                 }
             ]
