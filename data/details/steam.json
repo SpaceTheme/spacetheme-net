@@ -1140,13 +1140,13 @@
             "date": "2025-03-27T00:33:48Z",
             "prerelease": false,
             "url": "https://github.com/SpaceTheme/Steam/releases/tag/v20250327",
-            "downloads": 133,
+            "downloads": 134,
             "body": "<h2>v2025-03-27 is now out!</h2>\n<h3>Bug fixes</h3>\n<ul>\n<li>Some icons of steam are 'empty squares' (<a href=\"https://github.com/SpaceTheme/Steam/issues/62\" data-hovercard-type=\"issue\" data-hovercard-url=\"/SpaceTheme/Steam/issues/62/hovercard\">#62</a>)</li>\n</ul>\n<h3>Know issue</h3>\n<ul>\n<li>If the \"Userpannel &amp; Downloadpannel\" option is active and you open the download page and back again, the userpannel &amp; downloadpannel is gone and is only available again after a Steam restart</li>\n</ul>\n<p><strong>Full Changelog</strong>: <a href=\"https://github.com/SpaceTheme/Steam/compare/v20250324...v20250327\"><code>v20250316..v20250324</code></a></p>",
             "assets": [
                 {
                     "name": "SpaceTheme_for_Steam.zip",
                     "size": 58645,
-                    "downloads": 133,
+                    "downloads": 134,
                     "url": "https://github.com/SpaceTheme/Steam/releases/download/v20250327/SpaceTheme_for_Steam.zip"
                 }
             ]
@@ -1174,13 +1174,13 @@
             "date": "2025-03-16T17:32:14Z",
             "prerelease": false,
             "url": "https://github.com/SpaceTheme/Steam/releases/tag/v20250316",
-            "downloads": 308,
+            "downloads": 309,
             "body": "<h2>v2025-03-16 is now out!</h2>\n<h3>Bug fixes</h3>\n<ul>\n<li>HLTB Infos When \"Gamepage always show game infos\" Option Is On</li>\n<li>Store Gamepage Queue button</li>\n</ul>\n<h3>Know issue</h3>\n<ul>\n<li>If the \"Userpannel &amp; Downloadpannel\" option is active and you open the download page and back again, the userpannel &amp; downloadpannel is gone and is only available again after a Steam restart</li>\n</ul>\n<p><strong>Full Changelog</strong>: <a href=\"https://github.com/SpaceTheme/Steam/compare/v20250315...v20250316\"><code>v20250315..v20250316</code></a></p>",
             "assets": [
                 {
                     "name": "SpaceTheme_for_Steam.zip",
                     "size": 58143,
-                    "downloads": 308,
+                    "downloads": 309,
                     "url": "https://github.com/SpaceTheme/Steam/releases/download/v20250316/SpaceTheme_for_Steam.zip"
                 }
             ]
@@ -1221,6 +1221,15 @@
         }
     ],
     "commits": [
+        {
+            "sha": "d7fff4b",
+            "title": "update: classnames",
+            "body": "",
+            "date": "2026-12-22T04:57:10Z",
+            "author": "SpaceEnergy",
+            "avatar": "https://avatars.githubusercontent.com/u/93218131?v=4",
+            "url": "https://github.com/SpaceTheme/Steam/commit/d7fff4b39993f7a82e9d7b319028e54b1e9ade5d"
+        },
         {
             "sha": "a4a32ec",
             "title": "chore: update Steam class names (5 renamed)",
@@ -1481,15 +1490,6 @@
             "author": "SpaceEnergy",
             "avatar": "https://avatars.githubusercontent.com/u/93218131?v=4",
             "url": "https://github.com/SpaceTheme/Steam/commit/6c1127dae2e465366077a9809f98254a1ccbef43"
-        },
-        {
-            "sha": "91a3804",
-            "title": "Merge pull request #238 from gorlock777/fix/size-on-disk-icon",
-            "body": "fix(plugin): render size on disk icon",
-            "date": "2026-10-28T18:23:57Z",
-            "author": "SpaceEnergy",
-            "avatar": "https://avatars.githubusercontent.com/u/93218131?v=4",
-            "url": "https://github.com/SpaceTheme/Steam/commit/91a380421757233340e17040fae2b866c43c2f20"
         }
     ]
 }
