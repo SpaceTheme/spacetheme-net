@@ -1222,6 +1222,15 @@
     ],
     "commits": [
         {
+            "sha": "bc5878c",
+            "title": "Update classnames.py",
+            "body": "",
+            "date": "2026-12-23T10:18:30Z",
+            "author": "SpaceEnergy",
+            "avatar": "https://avatars.githubusercontent.com/u/93218131?v=4",
+            "url": "https://github.com/SpaceTheme/Steam/commit/bc5878c12d97bbf43103ff08f4c5b283ad128920"
+        },
+        {
             "sha": "d7fff4b",
             "title": "update: classnames",
             "body": "",
@@ -1481,15 +1490,6 @@
             "author": "SpaceEnergy",
             "avatar": "https://avatars.githubusercontent.com/u/93218131?v=4",
             "url": "https://github.com/SpaceTheme/Steam/commit/0eb5d7f1638391ddee30f92544b3cdfb2ccff769"
-        },
-        {
-            "sha": "6c1127d",
-            "title": "add: classname updater",
-            "body": "",
-            "date": "2026-10-30T17:53:32Z",
-            "author": "SpaceEnergy",
-            "avatar": "https://avatars.githubusercontent.com/u/93218131?v=4",
-            "url": "https://github.com/SpaceTheme/Steam/commit/6c1127dae2e465366077a9809f98254a1ccbef43"
         }
     ]
 }
