@@ -1,6 +1,6 @@
 {
-    "updated": "2026-12-25T06:12:46.315Z",
-    "total_downloads": 583302,
+    "updated": "2026-12-25T13:57:02.881Z",
+    "total_downloads": 584042,
     "total_stars": 370,
     "themes": {
         "steam-custom-artworks": {
@@ -60,13 +60,13 @@
             "description": "Theme with a dark aesthetic and modular-inspired look, offering clarity, flexibility, and an enhanced user experience.",
             "license": "MIT",
             "stars": 300,
-            "forks": 31,
+            "forks": 32,
             "issues": 20,
-            "downloads": 573431,
+            "downloads": 574171,
             "sources": {
                 "releases": 13279,
                 "clones": 0,
-                "steambrew": 560152
+                "steambrew": 560892
             },
             "clonesCounted": {
                 "total": 0,
