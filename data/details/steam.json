@@ -868,13 +868,13 @@
             "date": "2025-06-28T21:51:25Z",
             "prerelease": false,
             "url": "https://github.com/SpaceTheme/Steam/releases/tag/v20250628",
-            "downloads": 947,
+            "downloads": 948,
             "body": "<h2>v2025-06-28 is now out!</h2>\n<h3>Skin</h3>\n<ul>\n<li><a href=\"https://github.com/SpaceTheme/Steam/commit/accca2f\"><code>accca2f</code></a> - Points Shop (WIP)</li>\n</ul>\n<h3>Bug fixes</h3>\n<ul>\n<li><a href=\"https://github.com/SpaceTheme/Steam/commit/8471210\"><code>8471210</code></a> - \"SteamDeck &amp; Giftcard\" Option</li>\n<li><a href=\"https://github.com/SpaceTheme/Steam/commit/2d266bd\"><code>2d266bd</code></a> - Bigger Banner Option Not Working For Non-Steam Games (<a href=\"https://github.com/SpaceTheme/Steam/issue/89\">#89</a>)</li>\n<li><a href=\"https://github.com/SpaceTheme/Steam/commit/72f3e81\"><code>72f3e81</code></a> - Alignment Issue With Account Changer (<a href=\"https://github.com/SpaceTheme/Steam/issue/91\">#91</a>)</li>\n<li><a href=\"https://github.com/SpaceTheme/Steam/commit/394ce66\"><code>394ce66</code></a> - Recordings And Screenshot Section Is Cut Off (<a href=\"https://github.com/SpaceTheme/Steam/issue/83\">#83</a>)</li>\n</ul>\n<h3>Know issue</h3>\n<ul>\n<li>If the \"Userpannel &amp; Downloadpannel\" option is active and you open the download page and back again, the userpannel &amp; downloadpannel is gone and is only available again after a Steam restart</li>\n</ul>\n<p><strong>Full Changelog</strong>: <a href=\"https://github.com/SpaceTheme/Steam/compare/v20250623...v20250628\"><code>v20250623...v20250628</code></a></p>",
             "assets": [
                 {
                     "name": "SpaceTheme_for_Steam.zip",
                     "size": 89425,
-                    "downloads": 947,
+                    "downloads": 948,
                     "url": "https://github.com/SpaceTheme/Steam/releases/download/v20250628/SpaceTheme_for_Steam.zip"
                 }
             ]
