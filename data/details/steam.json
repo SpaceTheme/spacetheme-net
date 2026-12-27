@@ -749,13 +749,13 @@
             "date": "2025-09-01T04:36:27Z",
             "prerelease": false,
             "url": "https://github.com/SpaceTheme/Steam/releases/tag/v20250901",
-            "downloads": 854,
+            "downloads": 855,
             "body": "<h2>v2025-09-01 is now out!</h2>\n<h3>Theme settings</h3>\n<ul>\n<li><a href=\"https://github.com/SpaceTheme/Steam/commit/2fecb03\"><code>2fecb03</code></a> - Improve \"Window Controls\" Option (Added \"Show only on hover\")</li>\n</ul>\n<h3>Bug fixes</h3>\n<ul>\n<li><a href=\"https://github.com/SpaceTheme/Steam/commit/a25812e\"><code>a25812e</code></a> - Millennium Theme Settings Are Cut Off</li>\n<li><a href=\"https://github.com/SpaceTheme/Steam/commit/41e5258\"><code>41e5258</code></a> - The Give an Award dialog is cut off and doesn't scroll (<a href=\"https://github.com/SpaceTheme/Steam/issues/98\" data-hovercard-type=\"issue\" data-hovercard-url=\"/SpaceTheme/Steam/issues/98/hovercard\">#98</a>)</li>\n<li><a href=\"https://github.com/SpaceTheme/Steam/commit/7f267c2\"><code>7f267c2</code></a> - enabling acrylic background causes play button area to get transparent (<a href=\"https://github.com/SpaceTheme/Steam/issues/101\" data-hovercard-type=\"issue\" data-hovercard-url=\"/SpaceTheme/Steam/issues/101/hovercard\">#101</a>)</li>\n</ul>\n<h3>Know issue</h3>\n<ul>\n<li>If the \"Userpannel &amp; Downloadpannel\" option is active and you open the download page and back again, the userpannel &amp; downloadpannel is gone and is only available again after a Steam restart</li>\n</ul>\n<p><strong>Full Changelog</strong>: <a href=\"https://github.com/SpaceTheme/Steam/compare/v20250821...v20250901\"><code>v20250821...v20250901</code></a></p>",
             "assets": [
                 {
                     "name": "SpaceTheme_for_Steam.zip",
                     "size": 101379,
-                    "downloads": 854,
+                    "downloads": 855,
                     "url": "https://github.com/SpaceTheme/Steam/releases/download/v20250901/SpaceTheme_for_Steam.zip"
                 }
             ]
@@ -783,13 +783,13 @@
             "date": "2025-08-19T14:07:38Z",
             "prerelease": false,
             "url": "https://github.com/SpaceTheme/Steam/releases/tag/v20250819",
-            "downloads": 65,
+            "downloads": 66,
             "body": "<h2>v2025-08-19 is now out!</h2>\n<h3>Theme settings</h3>\n<ul>\n<li><a href=\"https://github.com/SpaceTheme/Steam/commit/6e250af\"><code>6e250af</code></a> - Added \"Window Controls\" - <em>Hide the Window Controls (Minimize, Maximize, Close) from the titlebar</em></li>\n<li><a href=\"https://github.com/SpaceTheme/Steam/commit/71d1d3c\"><code>71d1d3c</code></a> - Added \"Info sidebar on right\" - <em>Changes the info sidebar from right to left</em></li>\n<li><a href=\"https://github.com/SpaceTheme/Steam/commit/bd7d519\"><code>bd7d519</code></a> - Update \"Gamepage\"</li>\n</ul>\n<h3>Update</h3>\n<ul>\n<li><a href=\"https://github.com/SpaceTheme/Steam/commit/268349b\"><code>268349b</code></a> -  Agecheck</li>\n<li><a href=\"https://github.com/SpaceTheme/Steam/commit/6624ae0\"><code>6624ae0</code></a> -  Store Navbar Max Width</li>\n</ul>\n<h3>Bug fixes</h3>\n<ul>\n<li><a href=\"https://github.com/SpaceTheme/Steam/commit/92cb64b\"><code>92cb64b</code></a> - Typing Message... indicator is out of chat window (<a href=\"https://github.com/SpaceTheme/Steam/issues/92\" data-hovercard-type=\"issue\" data-hovercard-url=\"/SpaceTheme/Steam/issues/92/hovercard\">#92</a>)</li>\n</ul>\n<h3>Know issue</h3>\n<ul>\n<li>If the \"Userpannel &amp; Downloadpannel\" option is active and you open the download page and back again, the userpannel &amp; downloadpannel is gone and is only available again after a Steam restart</li>\n</ul>\n<p><strong>Full Changelog</strong>: <a href=\"https://github.com/SpaceTheme/Steam/compare/v20250812...v20250819\"><code>v20250812...v20250819</code></a></p>",
             "assets": [
                 {
                     "name": "SpaceTheme_for_Steam.zip",
                     "size": 100462,
-                    "downloads": 65,
+                    "downloads": 66,
                     "url": "https://github.com/SpaceTheme/Steam/releases/download/v20250819/SpaceTheme_for_Steam.zip"
                 }
             ]
@@ -817,13 +817,13 @@
             "date": "2025-07-27T21:35:40Z",
             "prerelease": false,
             "url": "https://github.com/SpaceTheme/Steam/releases/tag/v20250727",
-            "downloads": 493,
+            "downloads": 494,
             "body": "<h2>v2025-07-27 is now out!</h2>\n<h3>Theme settings</h3>\n<ul>\n<li><a href=\"https://github.com/SpaceTheme/Steam/commit/f40b457\"><code>f40b457</code></a> - Update \"Gamepage\"</li>\n</ul>\n<h3>Skin</h3>\n<ul>\n<li><a href=\"https://github.com/SpaceTheme/Steam/commit/b355cbc\"><code>b355cbc</code></a> -  Steam Beta Store Navbar (WIP)</li>\n</ul>\n<h3>Improve</h3>\n<ul>\n<li><a href=\"https://github.com/SpaceTheme/Steam/commit/368bcf6\"><code>368bcf6</code></a> - Store Valve Footer</li>\n</ul>\n<h3>Bug fixes</h3>\n<ul>\n<li><a href=\"https://github.com/SpaceTheme/Steam/commit/c25635c\"><code>c25635c</code></a> - Store Navbar Big Space Between Buttons</li>\n<li><a href=\"https://github.com/SpaceTheme/Steam/commit/3181286\"><code>3181286</code></a> - 2 Steam Loading Visuals (<a href=\"https://github.com/SpaceTheme/Steam/issue/94\">#94</a>)</li>\n</ul>\n<h3>Know issue</h3>\n<ul>\n<li>If the \"Userpannel &amp; Downloadpannel\" option is active and you open the download page and back again, the userpannel &amp; downloadpannel is gone and is only available again after a Steam restart</li>\n</ul>\n<p><strong>Full Changelog</strong>: <a href=\"https://github.com/SpaceTheme/Steam/compare/v20250725...v20250727\"><code>v20250725...v20250727</code></a></p>",
             "assets": [
                 {
                     "name": "SpaceTheme_for_Steam.zip",
                     "size": 93426,
-                    "downloads": 493,
+                    "downloads": 494,
                     "url": "https://github.com/SpaceTheme/Steam/releases/download/v20250727/SpaceTheme_for_Steam.zip"
                 }
             ]
@@ -868,13 +868,13 @@
             "date": "2025-06-28T21:51:25Z",
             "prerelease": false,
             "url": "https://github.com/SpaceTheme/Steam/releases/tag/v20250628",
-            "downloads": 948,
+            "downloads": 949,
             "body": "<h2>v2025-06-28 is now out!</h2>\n<h3>Skin</h3>\n<ul>\n<li><a href=\"https://github.com/SpaceTheme/Steam/commit/accca2f\"><code>accca2f</code></a> - Points Shop (WIP)</li>\n</ul>\n<h3>Bug fixes</h3>\n<ul>\n<li><a href=\"https://github.com/SpaceTheme/Steam/commit/8471210\"><code>8471210</code></a> - \"SteamDeck &amp; Giftcard\" Option</li>\n<li><a href=\"https://github.com/SpaceTheme/Steam/commit/2d266bd\"><code>2d266bd</code></a> - Bigger Banner Option Not Working For Non-Steam Games (<a href=\"https://github.com/SpaceTheme/Steam/issue/89\">#89</a>)</li>\n<li><a href=\"https://github.com/SpaceTheme/Steam/commit/72f3e81\"><code>72f3e81</code></a> - Alignment Issue With Account Changer (<a href=\"https://github.com/SpaceTheme/Steam/issue/91\">#91</a>)</li>\n<li><a href=\"https://github.com/SpaceTheme/Steam/commit/394ce66\"><code>394ce66</code></a> - Recordings And Screenshot Section Is Cut Off (<a href=\"https://github.com/SpaceTheme/Steam/issue/83\">#83</a>)</li>\n</ul>\n<h3>Know issue</h3>\n<ul>\n<li>If the \"Userpannel &amp; Downloadpannel\" option is active and you open the download page and back again, the userpannel &amp; downloadpannel is gone and is only available again after a Steam restart</li>\n</ul>\n<p><strong>Full Changelog</strong>: <a href=\"https://github.com/SpaceTheme/Steam/compare/v20250623...v20250628\"><code>v20250623...v20250628</code></a></p>",
             "assets": [
                 {
                     "name": "SpaceTheme_for_Steam.zip",
                     "size": 89425,
-                    "downloads": 948,
+                    "downloads": 949,
                     "url": "https://github.com/SpaceTheme/Steam/releases/download/v20250628/SpaceTheme_for_Steam.zip"
                 }
             ]
