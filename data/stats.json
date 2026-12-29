@@ -1,6 +1,6 @@
 {
-    "updated": "2026-12-29T03:00:27.742Z",
-    "total_downloads": 590683,
+    "updated": "2026-12-29T11:10:20.178Z",
+    "total_downloads": 591053,
     "total_stars": 371,
     "themes": {
         "steam-custom-artworks": {
@@ -62,11 +62,11 @@
             "stars": 301,
             "forks": 34,
             "issues": 22,
-            "downloads": 580793,
+            "downloads": 581162,
             "sources": {
                 "releases": 13288,
                 "clones": 0,
-                "steambrew": 567505
+                "steambrew": 567874
             },
             "clonesCounted": {
                 "total": 0,
@@ -179,9 +179,9 @@
             "stars": 9,
             "forks": 2,
             "issues": 0,
-            "downloads": 5390,
+            "downloads": 5391,
             "sources": {
-                "releases": 5390,
+                "releases": 5391,
                 "clones": 0
             },
             "clonesCounted": {
