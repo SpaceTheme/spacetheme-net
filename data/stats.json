@@ -1,6 +1,6 @@
 {
-    "updated": "2026-12-30T16:12:58.795Z",
-    "total_downloads": 592739,
+    "updated": "2026-12-30T22:11:31.379Z",
+    "total_downloads": 593129,
     "total_stars": 371,
     "themes": {
         "steam-custom-artworks": {
@@ -14,11 +14,11 @@
             "description": "Custom covers, banners, heroes and logos for your Steam library in one consistent style.",
             "license": "MIT",
             "stars": 32,
-            "forks": 2,
-            "issues": 31,
-            "downloads": 1909,
+            "forks": 3,
+            "issues": 32,
+            "downloads": 1912,
             "sources": {
-                "releases": 1909,
+                "releases": 1912,
                 "clones": 0
             },
             "clonesCounted": {
@@ -62,11 +62,11 @@
             "stars": 301,
             "forks": 34,
             "issues": 22,
-            "downloads": 582837,
+            "downloads": 583223,
             "sources": {
                 "releases": 13288,
                 "clones": 0,
-                "steambrew": 569549
+                "steambrew": 569935
             },
             "clonesCounted": {
                 "total": 0,
@@ -179,9 +179,9 @@
             "stars": 9,
             "forks": 2,
             "issues": 0,
-            "downloads": 5396,
+            "downloads": 5397,
             "sources": {
-                "releases": 5396,
+                "releases": 5397,
                 "clones": 0
             },
             "clonesCounted": {
